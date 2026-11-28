@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff5ed">
+    <title>birthdaynita</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="floating-decor">♡</div>
+    <div class="floating-decor decor-two">✿</div>
+    <div class="floating-decor decor-three">✦</div>
+
+    <nav class="navbar">
+        <div class="logo">little day <span>♡</span></div>
+        <div class="nav-label">made with love for anita</div>
+        <button class="music-btn" id="musicBtn" onclick="toggleMusic()">
+            ♫ play our song
+        </button>
+
+        <audio id="bgMusic" loop>
+            <source src="assets/music.mp3" type="audio/mpeg">
+        </audio>
+    </nav>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-tag">✿ a special day for someone special ✿</div>
+            <h1>hey, <span>sayangg!</span></h1>
+            <p>someone special was born today.<br>
+                and i made a little something for you.</p>
+            <div class="hero-photo">
+                <img src="assets/foto1.jpeg" alt="A special memory">
+                <span class="photo-sticker">that's you! ♡</span>
+            </div>
+            <button class="main-btn" onclick="goToGallery()">
+                open your surprise <span>♡</span>
+            </button>
+            <div class="scroll-hint">there's more below ↓</div>
+        </section>
+        ]
+        <section class="gallery-section" id="gallery">
+            <div class="section-tag">01 — our little memories</div>
+            <h2>little moments,<br><em>big memories.</em></h2>
+            <p class="section-desc">some moments i'd like to keep a little longer.</p>
+
+            <div class="gallery-grid" id="galleryGrid"></div>
+        </section>
+
+        <section class="birthday-section" id="birthday">
+            <div class="section-tag">02 — today's all about you</div>
+            <div class="birthday-card">
+                <div class="cake">🎂</div>
+                <p class="small-text">a little celebration for</p>
+                <h2>happy birthday,<br><em>nita sayang!</em></h2>
+                <p>another year, another chapter, and so many beautiful things waiting ahead.</p>
+                <button class="main-btn" onclick="celebrate()">make a wish ✨</button>
+            </div>
+        </section>
+
+        <section class="letter-section" id="letter">
+            <div class="section-tag">03 — a little letter</div>
+            <h2>something from<br><em>my heart.</em></h2>
+
+            <div class="letter-envelope" id="envelope">
+                <div class="envelope-icon">💌</div>
+                <p>there's a little letter for you.</p>
+                <button class="main-btn" onclick="openLetter()">open my letter ♡</button>
+            </div>
+
+            <div class="letter-content hidden" id="letterContent">
+                <div class="letter-paper">
+                    <p class="letter-date">a letter for nita ♡</p>
+                    <h3>happy birthday, sayang.</h3>
+                    <p>hari ini adalah hari kamu. hari di mana seseorang yang begitu berharga mendapatkan satu tahun
+                        lagi untuk tumbuh, belajar, dan menemukan banyak hal baik dalam hidupnya.</p>
+                    <p>aku harap di umur yang baru ini, kamu selalu diberikan kesehatan, kebahagiaan, dan kekuatan untuk
+                        melewati apa pun yang sedang kamu hadapi.</p>
+                    <p>semoga hal-hal kecil bisa terus membuat kamu tersenyum. semoga semua yang sedang kamu usahakan
+                        perlahan menemukan jalannya.</p>
+                    <p>jangan terlalu keras sama diri sendiri, ya. kamu juga pantas mendapatkan banyak hal baik. jangan
+                        lupa bahagia, jangan lupa istirahat.</p>
+                    <p>thank you for being you. i'm wishing you all the happiness in the world.</p>
+                    <p class="letter-sign">with love,<br><strong>your favorite person ♡</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="ending-section" id="ending">
+            <div class="ending-flower">🌷</div>
+            <h2>the world is a little<br><em>better with you in it.</em></h2>
+            <p>happy birthday once again, bubub.</p>
+            <p class="ending-small">i hope life treats you gently. ♡</p>
+            <button class="main-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+                back to the beginning ↑
+            </button>
+            <div class="footer">made with ♡, just for you.</div>
+        </section>
+    </main>
+
+    <div class="lightbox hidden" id="lightbox" onclick="closeLightbox()">
+        <button class="close-lightbox">×</button>
+        <img id="lightboxImage" src="" alt="Memory">
+        <p id="lightboxCaption"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
